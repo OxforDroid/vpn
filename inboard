@@ -1,0 +1,37 @@
+{
+  "id": 17,
+  "userId": 0,
+  "up": 640343070,
+  "down": 788425795,
+  "total": 0,
+  "allTime": 1428768865,
+  "remark": "post222",
+  "enable": true,
+  "expiryTime": 0,
+  "trafficReset": "never",
+  "lastTrafficResetTime": 0,
+  "listen": "",
+  "port": 8443,
+  "protocol": "vless",
+  "settings": "{\n  \"clients\": [\n    {\n      \"id\": \"3ff981ae-b606-4301-b7d5-09e1fb9b513e\",\n      \"security\": \"\",\n      \"password\": \"\",\n      \"flow\": \"xtls-rprx-vision\",\n      \"email\": \"smuk852s\",\n      \"limitIp\": 0,\n      \"totalGB\": 0,\n      \"expiryTime\": 0,\n      \"enable\": true,\n      \"tgId\": 0,\n      \"subId\": \"n2kwvkav23miocl0\",\n      \"comment\": \"\",\n      \"reset\": 0,\n      \"created_at\": 1775448276000,\n      \"updated_at\": 1775448276000\n    }\n  ],\n  \"decryption\": \"none\",\n  \"encryption\": \"none\",\n  \"testseed\": [\n    900,\n    500,\n    900,\n    256\n  ]\n}",
+  "streamSettings": "{\n  \"network\": \"tcp\",\n  \"security\": \"reality\",\n  \"externalProxy\": [],\n  \"realitySettings\": {\n    \"show\": true,\n    \"xver\": 0,\n    \"target\": \"www.google.com:443\",\n    \"serverNames\": [\n      \"www.google.com\"\n    ],\n    \"privateKey\": \"YDFe6iErFVcWtJz30bcpbMiU3fVVwAgrrB8go0-Z71g\",\n    \"minClientVer\": \"\",\n    \"maxClientVer\": \"\",\n    \"maxTimediff\": 0,\n    \"shortIds\": [\n      \"1234abcd\"\n    ],\n    \"mldsa65Seed\": \"\",\n    \"settings\": {\n      \"publicKey\": \"5VJukL7tuBjm_URt8kUGTuIVTRtCaZSvZZTqbeHA7nc\",\n      \"fingerprint\": \"chrome\",\n      \"serverName\": \"\",\n      \"spiderX\": \"/\",\n      \"mldsa65Verify\": \"\"\n    }\n  },\n  \"tcpSettings\": {\n    \"acceptProxyProtocol\": false,\n    \"header\": {\n      \"type\": \"none\"\n    }\n  }\n}",
+  "tag": "inbound-8443",
+  "sniffing": "{\n  \"enabled\": true,\n  \"destOverride\": [\n    \"http\",\n    \"tls\",\n    \"quic\",\n    \"fakedns\"\n  ],\n  \"metadataOnly\": false,\n  \"routeOnly\": false\n}",
+  "clientStats": [
+    {
+      "id": 18,
+      "inboundId": 17,
+      "enable": true,
+      "email": "smuk852s",
+      "uuid": "3ff981ae-b606-4301-b7d5-09e1fb9b513e",
+      "subId": "n2kwvkav23miocl0",
+      "up": 637345709,
+      "down": 784168099,
+      "allTime": 1421513808,
+      "expiryTime": 0,
+      "total": 0,
+      "reset": 0,
+      "lastOnline": 1775465989070
+    }
+  ]
+}
